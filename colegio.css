@@ -1,0 +1,219 @@
+body {
+    background-color: #f7f5f0; 
+    color: #1a2530;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.barra-alta {
+    background-color: #1b365d; 
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 3px solid #d4af37; 
+}
+
+.barra-alta .contenedor {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.titulo-colegio {
+    font-size: 32px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.eslogan {
+    font-size: 16px;
+    font-style: italic;
+    color: #d4af37;
+}
+
+.enlaces-cabecera {
+    margin-top: 10px;
+    display: flex;
+    gap: 15px;
+}
+
+.barra-alta a, .contenedor-botones a {
+    color: white;
+    text-decoration: none;
+    background-color: #c49a45; 
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    border: 1px solid #9a762e;
+}
+
+.barra-alta a:hover, .contenedor-botones a:hover {
+    background-color: #1b365d;
+    border-color: #ffffff;
+}
+
+.seccion-fondo {
+    background-image: linear-gradient(rgba(27, 54, 93, 0.7), rgba(27, 54, 93, 0.7)), url('fondo.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 60vh; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.Botones-centro h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.Logo {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    z-index: 10;
+}
+
+.contenedor-institucional {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.Mision, .Vision {
+    background-color: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    border-top: 4px solid #1b365d;
+}
+
+.Mision h1, .Vision h1 {
+    color: #1b365d;
+    font-size: 24px;
+    margin-top: 0;
+    border-bottom: 2px solid #f0e6d2;
+    padding-bottom: 10px;
+}
+
+.Mision p, .Vision p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4a5568;
+    text-align: justify;
+}
+
+.body-formulario {
+    background-color: #f0f4f8;
+}
+
+.contenedor-formulario {
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.grid-datos {
+    background-color: white;
+    text-align: center;
+    border: 2px solid #1b365d;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.grid-datos legend {
+    font-size: 20px;
+    font-weight: bold;
+    color: #1b365d;
+    padding: 0 10px;
+}
+
+.grid-datos label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.grid-datos input, .grid-datos select, .grid-datos textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.grid-datos input:focus, .grid-datos select:focus, .grid-datos textarea:focus {
+    border-color: #1b365d;
+    outline: none;
+    box-shadow: 0 0 5px rgba(27, 54, 93, 0.2);
+}
+
+.boton-enviar {
+    display: block;
+    width: 100%;
+    background-color: #1b365d;
+    color: white;
+    border: none;
+    padding: 14px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-top: 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-enviar:hover {
+    background-color: #c49a45;
+}
+
+.titulo-galeria {
+    text-align: center;
+    color: #1b365d;
+    margin-top: 40px;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px; 
+    width: 100%;
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.galeria img {
+    display: block; 
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.galeria img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(27, 54, 93, 0.3);
+}
